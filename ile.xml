@@ -1,0 +1,11 @@
+<shop>
+    <product>
+        <name>Keyboard</name>
+        <price>600</price>
+    </product>
+
+    <product>
+        <name>Mouse</name>
+        <price>200</price>
+    </product>
+</shop>
